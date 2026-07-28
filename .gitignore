@@ -35,8 +35,9 @@ yarn-error.log*
 .env*.local
 !.env.example
 
-# drizzle
-/drizzle
+# drizzle (exclude only migration files, keep schema)
+/drizzle/*.sql
+/drizzle/meta
 
 # Excel files with student data
 *.xlsx
